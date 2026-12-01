@@ -22,7 +22,7 @@
    const payload=Object.fromEntries(new FormData(form).entries());
    try{
      await fetch(endpoint,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
-     form.reset();status.textContent="Your enquiry has been sent. Thank you. Please watch for a reply from VaultX Consulting.";
+     form.reset();button.disabled=false;status.textContent="Your enquiry has been sent. Thank you. Please watch for an acknowledgement email from VaultX Consulting.";
    }catch(err){status.textContent="We couldn't send your enquiry. Please try again later or email support@vaultx-crypto.com.";button.disabled=false;}
  });
 })();
