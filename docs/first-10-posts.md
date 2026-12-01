@@ -1,48 +1,41 @@
-# VaultX Consulting — first 10 organic posts
-Use these as draft educational posts. Add no profit screenshots, claims of expertise you cannot substantiate, fabricated testimonials or promises to recover losses. Each post should link to the workbook page and disclose the account's business identity.
+# VaultX Consulting — first 10 scam-awareness posts
 
-## Post 1 — A losing trade is not a lesson until you review it
-A red trade on its own tells you very little. What was your plan? What did you know at entry? Did you follow your rules? Record the decision before judging the result. Our free review workbook gives you a structured place to start. [Workbook](https://natecruzbtc2-alt.github.io/Lending-page/workbook.html)
-#ForexEducation #TradingJournal
+These drafts are for people affected by suspected Forex fraud, fake brokers and fraudulent trading platforms. They are not about ordinary trading losses. Do not promise recovery, imply regulatory authority, fabricate testimonials or pressure people to contact you. Do not target or accept residents of the United States or Germany.
 
-## Post 2 — Three costs traders should understand
-Spread, commission and overnight financing can all affect a position. Check the provider's current fee schedule and product terms rather than relying on a headline spread. Education first; no trade is risk-free.
-#ForexBasics #RiskAwareness
+## Post 1 — Stop sending money
+If a Forex platform says you must pay another fee to unlock a withdrawal, pause. Do not send more money until you have independently checked the claim. Contact your bank or payment provider through its official contact details.
 
-## Post 3 — Leverage magnifies exposure
-Leverage can increase market exposure relative to the cash deposited. That can magnify losses as well as gains. Make sure you understand margin, close-out rules and the product you're trading before taking risk.
-#ForexRisk #TradingEducation
+## Post 2 — Preserve the evidence
+Keep messages, emails, receipts, transaction references, website addresses and a dated timeline. Preserve originals. Never put passwords, seed phrases or account numbers in a public post or general enquiry form.
 
-## Post 4 — Your journal should record the plan, not just P&L
-Record the reason for entry, invalidation point, costs, emotional state and whether you followed your plan. A journal is for honest review, not proving you're always right.
-#TradingJournal #TradingProcess
+## Post 3 — Contact your bank promptly
+Ask your bank, card issuer or payment provider what options may exist for the specific payment. Be accurate about what happened and use official contact channels. No payment reversal is guaranteed.
 
-## Post 5 — The urge to win it back
-Feeling pressure to recover a loss quickly can make decision-making harder. Taking a break is a valid choice. Be wary of anyone who uses urgency or promises to get your money back.
-#TradingPsychology #ScamAwareness
+## Post 4 — Beware of recovery agents who contact you first
+An unsolicited message claiming your stolen funds have been found may be another scam. Verify the person's identity and professional status independently before engaging.
 
-## Post 6 — Verify a provider independently
-A polished website or social profile is not proof of authorization. Check the provider's exact legal name and registration using the relevant regulator's official resources. Don't rely on screenshots sent by a salesperson.
-#InvestorEducation #DueDiligence
+## Post 5 — Upfront recovery fees are a warning sign
+Be cautious of supposed taxes, release charges, insurance payments or verification deposits. Guaranteed recovery claims and urgency are serious red flags.
 
-## Post 7 — Stop orders are not magic
-Execution can differ from an expected price during gaps, volatility or illiquid conditions. Understand order types and the provider's execution terms. A stop order does not remove market risk.
-#ForexRisk #MarketEducation
+## Post 6 — Report through official channels
+Use the fraud-reporting body, financial regulator and law-enforcement channels relevant to your jurisdiction. Find their websites independently rather than following links sent by the suspected scammer.
 
-## Post 8 — Questions to ask before paying for education
-What exactly is included? What does it cost? Is there a refund policy? Are results being promised? Is the provider's identity verifiable? Avoid pressure tactics and guaranteed-profit claims.
-#ForexEducation #ConsumerAwareness
+## Post 7 — Never share remote access
+A legitimate helper should not need your email password, banking login, one-time code, wallet seed phrase or remote control of your device to explain general next steps.
 
-## Post 9 — A no-trade day can be a decision
-You do not have to trade every day. If your plan isn't clear or you're tired, stressed or reacting emotionally, stepping away can protect your ability to make a considered decision later.
-#TradingDiscipline #TradingPsychology
+## Post 8 — Check the legal identity
+A polished website is not proof. Check the exact legal entity, physical contact details, professional authorization where required, written fees and complaint process.
 
-## Post 10 — Review your process, not someone else's lifestyle
-Luxury photos and profit claims don't show the full risk, costs or losses behind a trading account. Focus on your own learning, your own records and independently verifiable information.
-#ForexLearning #RiskManagement
+## Post 9 — Keep a clear incident timeline
+Write down when you were contacted, what was promised, when you paid, how you paid and when withdrawal problems began. Keep detailed financial evidence secure and share it only through verified official channels.
 
-## Posting routine
-- Publish 3 posts per week across one or two platforms where your audience already spends time.
-- Respond to genuine questions with educational information, not individualized trade instructions.
-- Never scrape groups, spam DMs, buy lists or imply a person can recover losses.
-- Track post date, platform, reach, clicks, workbook requests and consent source.
+## Post 10 — You are not alone, and you do not need to rush
+Being targeted by fraud can be stressful. Take time to verify every new contact. Do not let anyone pressure you into paying more money or making a quick decision.
+
+## Publishing rules
+- Publish educational scam-awareness content only; no guaranteed recovery, “funds located” claims or fabricated success stories.
+- Do not target or accept US or German residents.
+- Do not ask people to post transaction details publicly.
+- Never request passwords, seed phrases, account numbers, identity documents or remote access through social media.
+- Do not scrape groups, spam direct messages or buy lead lists.
+- Use a secure, privacy-reviewed intake process and separate consent for any named referral.
