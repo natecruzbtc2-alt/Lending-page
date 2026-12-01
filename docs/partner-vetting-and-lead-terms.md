@@ -1,46 +1,48 @@
-# Education partner vetting and lead terms — working template
+# Scam-support partner vetting and lead terms — working template
 
-## Partner qualification
-Do not refer a person to a provider until the provider and proposed activity have been reviewed.
+## Scope and excluded jurisdictions
+VaultX Consulting focuses exclusively on people affected by suspected Forex scams, fake brokers, fraudulent trading platforms and related impersonation fraud. Ordinary trading or market losses are out of scope. VaultX does not accept clients resident in the United States or Germany. Other jurisdictions may be served only after jurisdiction-specific legal and operational review.
 
-For each prospective provider, record:
-- Exact legal name, operating jurisdiction, website and physical business contact.
-- Service offered: education, coaching, signals, account management, brokerage, CFD dealing or other.
-- Whether it offers regulated products or activities; identify the regulator and verify status using official registers.
-- Whether the provider is subject to warnings, disciplinary action, complaints or insolvency concerns.
-- Full fee schedule, cancellation/refund terms and any recurring charges.
-- Claims made in advertising: reject guaranteed returns, “risk-free” claims and loss-recovery promises.
-- Data handling: fields requested, purpose, retention, subprocessors, storage location, security, breach contact and deletion process.
-- Whether the proposed referral arrangement could constitute a regulated activity or create conflicts. Obtain Canadian securities/derivatives counsel review before operating.
-- Written permission to use name/logo and approved description.
+## Partner categories to assess
+Potential partners may include appropriately qualified lawyers, regulated claims or payment-dispute professionals where lawful, licensed insolvency or consumer-protection specialists, and reputable victim-support organisations. A blockchain tracing vendor is not automatically a recovery professional and must not be represented as able to retrieve funds.
 
-## Three prospects to research — not endorsements
-1. Independent Canadian financial-literacy or investor-education organization (non-commercial education).
-2. Established trading-education provider with verifiable legal entity, transparent curriculum and no return guarantees.
-3. Qualified Canadian financial professional or firm only if appropriately registered for the activity and the referral model is legally approved.
+## Mandatory due diligence — no referral until complete
+For each prospective provider, record and independently verify:
+- Exact legal name, company number, jurisdiction, physical business contact and beneficial ownership where appropriate.
+- Professional service offered and the precise role: legal advice, payment dispute assistance, investigation, tracing, complaints support or other.
+- Relevant regulator, licence or professional-body status using official registers; confirm the status covers the actual service offered.
+- Official warnings, disciplinary action, litigation, insolvency, complaints and adverse findings.
+- Written scope, all fixed/contingent fees, advance fees, cancellation and refund terms.
+- Whether claims imply guaranteed recovery, special access to banks/authorities, or certainty of tracing/return. Reject misleading or unverifiable claims.
+- Data requested, lawful purpose, minimum necessary fields, storage location, subprocessors, security, retention, deletion and breach contact.
+- Countries served and excluded, including written confirmation that US and German residents are not solicited or accepted through VaultX.
+- Whether referral fees or the proposed activity trigger legal, professional, privacy, consumer-protection, securities or other regulatory requirements. Obtain qualified counsel review before operating.
 
-No organization is vetted or partnered merely by appearing on this list. Confirm current facts directly and independently.
+## Never refer to
+- Unsolicited “recovery agents” promising guaranteed refunds.
+- Providers demanding crypto, gift cards, wallet seed phrases, passwords, one-time codes or remote device access.
+- Providers requiring unexplained advance “tax”, “release”, “insurance” or “verification” payments.
+- Unverifiable entities, shell websites, impersonators or providers with unresolved official warnings.
+- Anyone asking VaultX to mislead victims, conceal fees or exaggerate recovery prospects.
 
-## Qualified lead — proposed definition for negotiation
-A lead is eligible for payment only if all conditions are satisfied:
-1. Unique adult contact with valid reachable email.
-2. Person voluntarily requested contact or information from the named provider.
-3. Provider and purpose were identified at the time of consent.
-4. Required consent evidence (timestamp, source, notice version and fields shared) is recorded.
-5. Lead is within the provider's agreed geography and service scope.
-6. No duplicate within the agreed lookback period.
-7. No fabricated, test, spam or materially invalid submission.
-8. Provider accepts/rejects within a written review period and gives a coded rejection reason.
+## Qualified enquiry — proposed definition
+A payable enquiry must satisfy all of the following:
+1. Adult contact with valid reachable contact details and a genuine request for information.
+2. The case concerns suspected Forex scam/fraud, not ordinary trading losses.
+3. Country of residence is recorded and is not the United States or Germany; jurisdiction is otherwise approved for the specific provider and referral activity.
+4. The person has explicitly requested contact from the specifically named provider.
+5. Consent evidence records timestamp, source, notice version, recipient, purpose and exact fields shared.
+6. Only minimum necessary information is disclosed; no credentials, identity documents or detailed financial records are included in a lead transfer.
+7. No duplicate within the agreed lookback period, fabricated/test/spam submission or materially invalid contact.
+8. Provider accepts/rejects within a written review period using a coded reason.
 
-## Commercial terms to negotiate
-- Fee per accepted qualified enquiry (not per trade, deposit, account opening or investment).
-- No incentive tied to trading volume, deposits, losses or investment performance.
-- Duplicate lookback window, rejection codes and evidence standard.
-- Payment timing, invoice process, tax treatment and dispute resolution.
-- No resale or onward disclosure; use only for named purpose.
-- Retention and deletion obligations; security and incident notification.
-- Audit rights for consent records and complaint handling.
-- Termination rights and handling of open leads.
-- Clear statement that VaultX does not provide investment recommendations or endorse returns.
+## Commercial terms
+- Fixed fee per accepted qualified enquiry only, never linked to funds recovered, claim value, trading volume, deposits or investment performance.
+- No payment for a referral unless the activity and fee model have been reviewed and are lawful in every relevant jurisdiction.
+- Define duplicate window, rejection reasons, review period, invoice and dispute process.
+- No resale or onward disclosure; named purpose only.
+- Security, retention, deletion, incident notification and audit rights.
+- Clear complaints, conflicts, termination and open-enquiry handling.
+- No guarantee of outcome and no claim that VaultX itself recovers funds.
 
-Do not invent a market rate. Obtain written quotes and have the arrangement reviewed before sending any personal information.
+Do not send personal information to a prospective partner during vetting. Obtain written approval and qualified legal/privacy review before launching referrals. This template is not legal advice.
