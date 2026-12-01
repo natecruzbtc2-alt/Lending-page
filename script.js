@@ -3,10 +3,25 @@
  if(menu&&nav)menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));});
  const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
  const form=document.getElementById("lead-form");if(!form)return;
- form.addEventListener("submit",async e=>{e.preventDefault();const endpoint=window.VAULTX_CONFIG?.formEndpoint;const status=document.getElementById("form-status");
- if(!endpoint){status.textContent="The form is currently in preview mode and has not sent your information. Please check back after the site owner enables secure form delivery.";return;}
- const button=form.querySelector("button");button.disabled=true;status.textContent="Sending your request…";
- try{const response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(form)))});if(!response.ok)throw new Error("Submission failed");window.location.href="thank-you.html";}
- catch(err){status.textContent="We couldn't submit the form. Please try again later.";button.disabled=false;}
+ const status=document.getElementById("form-status");
+ const country=form.elements.country, scam=form.elements.scam_type;
+ function checkEligibility(){
+   const excluded=country.value==="United States"||country.value==="Germany"||scam.value==="Ordinary trading loss";
+   if(excluded){status.textContent="Thank you for your interest. VaultX cannot accept enquiries from US or German residents or ordinary trading-loss cases.";return false;}
+   status.textContent="";return true;
+ }
+ country.addEventListener("change",checkEligibility);scam.addEventListener("change",checkEligibility);
+ form.addEventListener("submit",async e=>{
+   e.preventDefault();
+   if(!form.reportValidity())return;
+   if(!checkEligibility())return;
+   const endpoint=window.VAULTX_CONFIG?.formEndpoint;
+   if(!endpoint){status.textContent="The form design is live, but secure submission has not yet been connected. Please contact support@vaultx-crypto.com for now.";return;}
+   const button=form.querySelector("button");button.disabled=true;status.textContent="Sending your enquiry…";
+   const payload=Object.fromEntries(new FormData(form).entries());
+   try{
+     await fetch(endpoint,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
+     form.reset();status.textContent="Your enquiry has been sent. Thank you. Please watch for a reply from VaultX Consulting.";
+   }catch(err){status.textContent="We couldn't send your enquiry. Please try again later or email support@vaultx-crypto.com.";button.disabled=false;}
  });
 })();
