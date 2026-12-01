@@ -31,18 +31,20 @@ This is an internal setup checklist for the Google Form and response spreadsheet
 - [ ] Do not add API keys, passwords or other secrets to the public website repository or client-side JavaScript.
 - [ ] The current VaultX helper adds an internal lead ID/status only; it is not intended to send email or share records with partners.
 
-## 5. Retention and deletion — choose and document before launch
-The business owner must choose a retention period appropriate to the actual purpose and legal obligations; there is no universal period that this checklist can decide for you.
-- [ ] Decide how long an unconverted workbook request is kept after the last interaction.
-- [ ] Decide how consent records and any complaint/legal records are handled separately where a longer period is required.
-- [ ] Record the approved period in the public Privacy Notice and in this internal checklist.
-- [ ] Assign someone to review records and delete or securely anonymize them when due.
-- [ ] Include the Form responses, spreadsheet, inbox, downloads, backups and any other copies in the deletion process.
+## 5. Retention and deletion — approved operating policy
+**VaultX's chosen policy:** keep an ordinary workbook enquiry for no longer than **12 months after the last meaningful interaction**, then securely delete or irreversibly anonymize it.
+
+- [ ] Apply the 12-month period to the Google Form response, CRM row, related inbox messages, downloads, exports and other copies.
+- [ ] Record the date of the last meaningful interaction and calculate a deletion due date.
+- [ ] Assign an owner to review records monthly and complete deletions when due.
+- [ ] Keep only the minimum consent/compliance or complaint/legal records that must be retained longer; document the legal reason, limit access and set a separate review/deletion date.
+- [ ] Do not treat the 12-month policy as permission to retain data longer where a shorter period is appropriate or a deletion request must be honored.
 
 ## 6. Before public launch
 - [ ] Verify the legal operator identity and that the published business address can receive privacy correspondence.
 - [ ] Review Google and GitHub provider terms, data locations and cross-border processing.
 - [ ] Assess applicable UK, Canadian and Quebec privacy obligations, including any required privacy impact assessment or written agreements for transfers.
+- [ ] Implement the 12-month retention policy and the actual access/security safeguards in all systems.
 - [ ] Complete and publish the Privacy Notice only after the actual practices are confirmed.
 - [ ] Test the complete workbook-request journey and the privacy contact mailbox.
 - [ ] Keep referral sharing and promotional email disabled until separate consent and compliance processes are approved.
