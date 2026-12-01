@@ -1,6 +1,6 @@
 # VaultX CRM — access and data-handling checklist
 
-This is an internal setup checklist for the Google Form and response spreadsheet. Complete it in the Google account that owns the form and spreadsheet. Do not publish or promote the form until the privacy notice and operating controls have been reviewed.
+This is an internal setup checklist for the Forex scam-support enquiry form and response spreadsheet. It is for suspected fraud cases only, not ordinary trading losses. VaultX does not accept US or German residents. Complete it in the Google account that owns the form and spreadsheet. Do not publish or promote the form until the privacy notice and operating controls have been reviewed.
 
 ## 1. Secure the Google account
 - [ ] Turn on two-step verification for the Google account that owns the form and CRM.
@@ -21,7 +21,7 @@ This is an internal setup checklist for the Google Form and response spreadsheet
 - [ ] Confirm the form is not restricted to an unintended audience and does not force sign-in unless you deliberately require it.
 - [ ] Turn off response-summary visibility to respondents.
 - [ ] Confirm the response destination is the intended VaultX CRM spreadsheet.
-- [ ] Keep the workbook-request consent separate from marketing consent and any future referral-sharing consent.
+- [ ] Keep enquiry-response consent separate from marketing consent and any future referral-sharing consent. Screen out ordinary trading losses and US/German residents.
 - [ ] Do not enable a generic “share with partners” checkbox. Any referral consent must name the specific recipient, purpose and fields shared, and be optional.
 - [ ] Submit one dummy test response, verify that it appears in the intended response tab, then delete the dummy response and any test copies.
 
@@ -29,7 +29,7 @@ This is an internal setup checklist for the Google Form and response spreadsheet
 - [ ] Review **Extensions → Apps Script → Triggers**. Keep only the spreadsheet form-submit trigger needed for the VaultX helper.
 - [ ] Review the Apps Script project access list and remove anyone who does not need access.
 - [ ] Do not add API keys, passwords or other secrets to the public website repository or client-side JavaScript.
-- [ ] The current VaultX helper adds an internal lead ID/status only; it is not intended to send email or share records with partners.
+- [ ] The current VaultX helper assigns internal lead IDs/statuses and copies enquiry rows into the Leads tab. It does not email leads or share records with partners. Verify that country eligibility and scam-only qualification are reviewed before any referral.
 
 ## 5. Retention and deletion — approved operating policy
 **VaultX's chosen policy:** keep an ordinary workbook enquiry for no longer than **12 months after the last meaningful interaction**, then securely delete or irreversibly anonymize it.
@@ -47,6 +47,6 @@ This is an internal setup checklist for the Google Form and response spreadsheet
 - [ ] Implement the 12-month retention policy and the actual access/security safeguards in all systems.
 - [ ] Complete and publish the Privacy Notice only after the actual practices are confirmed.
 - [ ] Test the complete workbook-request journey and the privacy contact mailbox.
-- [ ] Keep referral sharing and promotional email disabled until separate consent and compliance processes are approved.
+- [ ] Keep referral sharing and promotional email disabled until a specific provider is vetted, named-recipient consent is implemented, and jurisdiction-specific legal/privacy review is complete. Never refer ordinary trading-loss cases or US/German residents.
 
 **Important:** This checklist is operational guidance, not legal advice or a certification that the CRM is compliant. Do not collect live leads until the owner has completed the checks and obtained appropriate privacy/legal review.
