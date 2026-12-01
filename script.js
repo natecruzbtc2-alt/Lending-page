@@ -6,8 +6,9 @@
  const status=document.getElementById("form-status");
  const country=form.elements.country, scam=form.elements.scam_type;
  function checkEligibility(){
-   const excluded=country.value==="United States"||country.value==="Germany"||scam.value==="Ordinary trading loss";
-   if(excluded){status.textContent="Thank you for your interest. VaultX cannot accept enquiries from US or German residents or ordinary trading-loss cases.";return false;}
+   const acceptedCountries=["Canada","United Kingdom","Belgium"];
+   const excluded=!acceptedCountries.includes(country.value)||scam.value==="Ordinary trading loss";
+   if(excluded){status.textContent="Thank you for your interest. VaultX currently accepts enquiries only from residents of Canada, the United Kingdom and Belgium involving suspected Forex fraud.";return false;}
    status.textContent="";return true;
  }
  country.addEventListener("change",checkEligibility);scam.addEventListener("change",checkEligibility);
