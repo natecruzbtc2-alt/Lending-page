@@ -18,11 +18,11 @@
    if(!checkEligibility())return;
    const endpoint=window.VAULTX_CONFIG?.formEndpoint;
    if(!endpoint){status.textContent="The form design is live, but secure submission has not yet been connected. Please contact support@vaultx-crypto.com for now.";return;}
-   const button=form.querySelector("button");button.disabled=true;status.textContent="Sending your enquiry…";
+   const button=form.querySelector("button");button.disabled=true;button.textContent="Sending…";status.textContent="Sending your enquiry…";
    const payload=Object.fromEntries(new FormData(form).entries());
    try{
      await fetch(endpoint,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
-     form.reset();button.disabled=false;status.textContent="Your enquiry has been sent. Thank you. Please watch for an acknowledgement email from VaultX Consulting.";
-   }catch(err){status.textContent="We couldn't send your enquiry. Please try again later or email support@vaultx-crypto.com.";button.disabled=false;}
+     form.reset();button.disabled=false;button.textContent="Submit enquiry →";status.textContent="Your submission request has been sent. Please check your inbox (and spam folder) for an acknowledgement email from VaultX Consulting. If no acknowledgement arrives, contact support@vaultx-crypto.com. A submission does not guarantee a recovery outcome.";
+   }catch(err){status.textContent="We could not send your submission request. Please try again later or email support@vaultx-crypto.com.";button.disabled=false;button.textContent="Submit enquiry →";}
  });
 })();
