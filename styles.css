@@ -232,3 +232,7 @@ body{background:var(--vx-ink);color:#f5f3ed}
 @media(prefers-reduced-motion:reduce){
  .process-card,.guide-card,.guide-card:after,.premium-hero .gold-btn,#lead-form button,.premium-header nav a,.country-list>a{transition:none!important}
 }
+
+/* Belgium card heading link inherits the editorial card treatment. */
+.guide-heading-link{color:inherit;text-decoration:none}
+.guide-heading-link:hover{color:var(--vx-gold-soft)}
