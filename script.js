@@ -1,6 +1,16 @@
 (() => {
  const menu=document.querySelector(".menu"),nav=document.querySelector(".header nav");
- if(menu&&nav)menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));});
+ if(menu&&nav){
+   const setMenu=(open)=>{
+     nav.classList.toggle("open",open);
+     menu.setAttribute("aria-expanded",String(open));
+     menu.setAttribute("aria-label",open?"Close navigation":"Open navigation");
+     menu.textContent=open?"×":"☰";
+   };
+   menu.addEventListener("click",()=>setMenu(menu.getAttribute("aria-expanded")!=="true"));
+   nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>setMenu(false)));
+   document.addEventListener("keydown",event=>{if(event.key==="Escape")setMenu(false);});
+ }
  const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
  const form=document.getElementById("lead-form");if(!form)return;
  const status=document.getElementById("form-status");
