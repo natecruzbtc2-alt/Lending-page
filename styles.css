@@ -260,7 +260,7 @@ body{background:var(--vx-ink);color:#f5f3ed}
 }
 .inner .micro a{
   color:#c7b27f;
-  text-decoration:none;
+  text-decoration:underline;
   text-underline-offset:4px;
 }
 .inner .micro a:hover{text-decoration:underline}
