@@ -32,7 +32,7 @@
    const payload=Object.fromEntries(new FormData(form).entries());
    try{
      await fetch(endpoint,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
-     form.reset();button.disabled=false;button.textContent="Submit enquiry →";status.textContent="Your submission request has been sent. Please check your inbox (and spam folder) for an acknowledgement email from VaultX Consulting. If no acknowledgement arrives, contact support@vaultx-crypto.com. A submission does not guarantee a recovery outcome.";
-   }catch(err){status.textContent="We could not send your submission request. Please try again later or email support@vaultx-crypto.com.";button.disabled=false;button.textContent="Submit enquiry →";}
+     form.reset();button.disabled=false;button.textContent="Send my enquiry for review →";status.textContent="Your submission request has been sent. Please check your inbox (and spam folder) for an acknowledgement email from VaultX Consulting. If no acknowledgement arrives, contact support@vaultx-crypto.com. A submission does not guarantee a recovery outcome.";
+   }catch(err){status.textContent="We could not send your submission request. Please try again later or email support@vaultx-crypto.com.";button.disabled=false;button.textContent="Send my enquiry for review →";}
  });
 })();
