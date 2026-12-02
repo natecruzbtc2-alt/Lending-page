@@ -283,7 +283,7 @@ body{background:var(--vx-ink);color:#f5f3ed}
 }
 .inner h1 em{color:var(--gold2)}
 .inner .lead,
-.inner>p:not(.micro):first-of-type{
+.inner h1 + p{
   max-width:760px;
   color:#c0c1c3;
   font-size:clamp(15px,1.7vw,17px);
