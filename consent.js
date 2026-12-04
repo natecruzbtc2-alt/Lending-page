@@ -51,6 +51,7 @@
     }
     window.gtag("consent", "update", consentState(p));
     if ((!p.analytics && !p.ads) || document.getElementById("vaultx-gtm")) return;
+    window.dataLayer.push({"gtm.start": new Date().getTime(), event:"gtm.js"});
     window.gtag("js", new Date());
     const s=document.createElement("script");
     s.id="vaultx-gtm"; s.async=true;
