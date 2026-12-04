@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const KEY = "vaultx_consent_v1";
-  const GTM_ID = "GTM-M9Q6LKV8";
+  const GTM_ID = "GTM-W9X6S3RT";
   const lang = (document.documentElement.lang || "en").toLowerCase();
   const copy = lang.startsWith("fr") ? {
     title:"Vos choix en matière de confidentialité",
