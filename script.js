@@ -32,13 +32,46 @@
    const button=form.querySelector("button");
    submitting=true;button.disabled=true;button.textContent="Sending…";status.textContent="Sending your enquiry…";
    const payload=Object.fromEntries(new FormData(form).entries());
-   try{
-     await fetch(endpoint,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
-     status.textContent="Your browser sent the enquiry request, but it cannot verify that the server recorded it. Please check your inbox and spam folder for an acknowledgement email. Keep this form open until you receive that email. If no acknowledgement arrives, contact support@vaultx-crypto.com before submitting again.";
-   }catch(err){
-     status.textContent="We could not send the enquiry request. Your entries have been kept on this page. Please try again later or contact support@vaultx-crypto.com.";
-   }finally{
+   const frameName="vaultx-form-response-frame";
+   let frame=document.getElementById(frameName);
+   if(frame)frame.remove();
+   frame=document.createElement("iframe");
+   frame.name=frameName;frame.id=frameName;frame.hidden=true;
+   document.body.appendChild(frame);
+   const submission=document.createElement("form");
+   submission.method="POST";
+   submission.action=endpoint;
+   submission.target=frameName;
+   submission.enctype="application/x-www-form-urlencoded";
+   submission.hidden=true;
+   const field=document.createElement("input");
+   field.type="hidden";field.name="payload";field.value=JSON.stringify(payload);
+   submission.appendChild(field);document.body.appendChild(submission);
+   let settled=false;
+   const cleanup=()=>{
+     window.removeEventListener("message",onMessage);
+     submission.remove();frame.remove();
      submitting=false;button.disabled=false;button.textContent="Send my enquiry for review →";
-   }
- });
+   };
+   const onMessage=event=>{
+     if(event.source!==frame.contentWindow||event.data?.type!=="vaultx-form-response")return;
+     settled=true;
+     const result=event.data.data||{};
+     cleanup();
+     if(result.success===true){
+       window.dataLayer=window.dataLayer||[];
+       window.dataLayer.push({event:"vaultx_enquiry_received"});
+       status.textContent="Your enquiry has been received. Your reference number is "+String(result.lead_id||"confirmed")+". Please check your email for an acknowledgement.";
+     }else{
+       status.textContent=result.message||"We could not confirm receipt of your enquiry. Please review the information and try again.";
+     }
+   };
+   window.addEventListener("message",onMessage);
+   submission.submit();
+   window.setTimeout(()=>{
+     if(settled)return;
+     cleanup();
+     status.textContent="We could not confirm receipt automatically. Please check your email for an acknowledgement before submitting again, or contact support@vaultx-crypto.com.";
+   },30000);
+ });;
 })();
