@@ -5,7 +5,7 @@
   const lang = (document.documentElement.lang || "en").toLowerCase();
   const copy = lang.startsWith("fr") ? {
     title:"Vos choix en matière de confidentialité",
-    body:"Nous utilisons des technologies facultatives d’analyse et de publicité pour comprendre l’utilisation du site et mesurer les campagnes. Elles ne sont activées qu’avec votre accord. Les fonctions essentielles restent actives.",
+    body:"Les technologies facultatives d’analyse et de publicité sont temporairement désactivées pendant un contrôle de sécurité du site. Les fonctions essentielles restent actives.",
     accept:"Tout accepter", reject:"Tout refuser", settings:"Personnaliser",
     analytics:"Analyse du site", ads:"Mesure publicitaire",
     analyticsHelp:"Aide à comprendre l’utilisation du site.", adsHelp:"Permet de mesurer les publicités et les conversions.",
@@ -13,7 +13,7 @@
     note:"Vous pouvez modifier votre choix à tout moment via le lien Paramètres de confidentialité."
   } : lang.startsWith("nl") ? {
     title:"Uw privacykeuzes",
-    body:"We gebruiken optionele analyse- en advertentietechnologieën om het websitegebruik te begrijpen en campagnes te meten. Deze worden alleen met uw toestemming geactiveerd. Essentiële functies blijven actief.",
+    body:"Optionele analyse- en advertentietechnologieën zijn tijdelijk uitgeschakeld terwijl we een veiligheidscontrole uitvoeren. Essentiële functies blijven actief.",
     accept:"Alles accepteren", reject:"Alles weigeren", settings:"Voorkeuren",
     analytics:"Websiteanalyse", ads:"Advertentiemeting",
     analyticsHelp:"Helpt ons het gebruik van de website te begrijpen.", adsHelp:"Maakt het meten van advertenties en conversies mogelijk.",
@@ -21,7 +21,7 @@
     note:"U kunt uw keuze op elk moment wijzigen via de link Privacyinstellingen."
   } : {
     title:"Your privacy choices",
-    body:"We use optional analytics and advertising technologies to understand website use and measure campaigns. They are activated only with your permission. Essential site functions remain active.",
+    body:"Optional analytics and advertising technologies are temporarily disabled while we complete a website security review. Essential site functions remain active.",
     accept:"Accept all", reject:"Reject optional", settings:"Settings",
     analytics:"Website analytics", ads:"Advertising measurement",
     analyticsHelp:"Helps us understand how the website is used.", adsHelp:"Allows measurement of advertising and conversions.",
@@ -37,27 +37,8 @@
       ad_personalization: p.ads ? "granted" : "denied"
     };
   }
-  function loadTagManager(p) {
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
-    if (!window.vaultxConsentDefaultsSet) {
-      window.gtag("consent", "default", {
-        analytics_storage:"denied", ad_storage:"denied",
-        ad_user_data:"denied", ad_personalization:"denied",
-        functionality_storage:"granted", security_storage:"granted",
-        wait_for_update:500
-      });
-      window.vaultxConsentDefaultsSet = true;
-    }
-    window.gtag("consent", "update", consentState(p));
-    if ((!p.analytics && !p.ads) || document.getElementById("vaultx-gtm")) return;
-    window.dataLayer.push({"gtm.start": new Date().getTime(), event:"gtm.js"});
-    window.gtag("js", new Date());
-    const s=document.createElement("script");
-    s.id="vaultx-gtm"; s.async=true;
-    s.src="https://www.googletagmanager.com/gtm.js?id="+encodeURIComponent(GTM_ID);
-    document.head.appendChild(s);
-  }
+  // Optional third-party tags are intentionally disabled during the security review.
+  function loadTagManager(p) { return; }
   function store(p) {
     const value={analytics:!!p.analytics,ads:!!p.ads,updatedAt:new Date().toISOString()};
     try { localStorage.setItem(KEY,JSON.stringify(value)); } catch(e) {}
