@@ -61,6 +61,14 @@
      if(result.success===true){
        window.dataLayer=window.dataLayer||[];
        window.dataLayer.push({event:"vaultx_enquiry_received"});
+       // Send the Google Ads conversion only after the form endpoint confirms receipt,
+       // and only when the visitor has opted into advertising measurement.
+       let adsConsent=false;
+       try { adsConsent=JSON.parse(localStorage.getItem("vaultx_consent_v1")||"null")?.ads===true; } catch(e) {}
+       if(adsConsent && typeof window.gtag==="function" && !window.__vaultxQualifiedEnquirySent){
+         window.__vaultxQualifiedEnquirySent=true;
+         window.gtag("event","conversion",{send_to:"AW-18611991271/NSdDCK-D1sQdEOfl8apF"});
+       }
        status.textContent="Your enquiry has been received. Your reference number is "+String(result.lead_id||"confirmed")+". Please check your email for an acknowledgement.";
      }else{
        status.textContent=result.message||"We could not confirm receipt of your enquiry. Please review the information and try again.";
